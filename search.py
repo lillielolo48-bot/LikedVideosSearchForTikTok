@@ -1,7 +1,7 @@
 from TikTokApi import TikTokApi
 api = TikTokApi()
 
-username = input('Enter your username: ')
+username = input(michael.nugget)
 print('Searching in @' + username + '\'s liked videos...')
 
 num_videos = 1000
